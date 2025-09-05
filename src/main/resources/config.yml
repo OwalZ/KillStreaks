@@ -1,0 +1,50 @@
+settings:
+  prefix: "&6[KillStreaks]&r "
+  perKillVisuals: true
+  # Autosave interval for highscores (seconds). File I/O runs async.
+  autoSaveSeconds: 120
+  # Reset racha al morir (true) o mantenerla (false)
+  resetOnDeath: true
+  # Optional fallback thresholds if no rewards sections are defined
+  thresholds: [3, 5, 7, 10, 15, 20]
+
+rewards:
+  "3":
+    title: "💨 Quickening!"
+    message: "⚡ %player% alcanzó una racha de 3 kills. ¡Más rápido que el viento!"
+    speed:
+      amplifier: 1 # Speed I
+      duration: 10 # seconds
+
+  "5":
+    title: "🎇 On Fire!"
+    message: "🎆 %player% está encendido con 5 kills seguidas!"
+    fireworks: 2
+
+  "7":
+    title: "🍏 Sustained!"
+    message: "🍏 %player% alcanzó 7 kills. ¡Tomen esta manzana de la victoria!"
+    giveItem:
+      type: "GOLDEN_APPLE"
+      amount: 1
+
+  "10":
+    title: "🔥 Dominating!"
+    message: "⚡ %player% está en racha de 10 kills, ¡deténganlo!"
+    strength:
+      amplifier: 1 # Strength I
+      duration: 15 # seconds
+
+  "15":
+    title: "⚔️ Rampage!"
+    message: "🗡️ %player% alcanzó 15 kills. ¡Ha obtenido la Blade of Fury!"
+    specialItem:
+      type: "IRON_SWORD"
+      name: "Blade of Fury"
+      amount: 1
+
+  "20":
+    title: "💀 GODLIKE!"
+    message: "🔥 %player% llegó a 20 kills consecutivas. ¡IMPARABLE!"
+    particleRain:
+      durationSeconds: 5

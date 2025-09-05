@@ -1,0 +1,26 @@
+name: KillStreaks
+version: '${version}'
+main: me.kaleb.KillStreaksPlugin
+api-version: '1.21'
+commands:
+  killstreaks:
+    description: Ver tu racha actual y mejor racha, o la de otro jugador; ver top, resetear y recargar config.
+    usage: /killstreaks [jugador|top|reset|reload]
+    aliases: [ks, streak, racha]
+    permission: killstreaks.view
+permissions:
+  killstreaks.view:
+    description: Permite ver tu propia racha.
+    default: true
+  killstreaks.view.others:
+    description: Permite ver la racha de otros jugadores.
+    default: op
+  killstreaks.top:
+    description: Permite ver el top de mejores rachas.
+    default: op
+  killstreaks.reset:
+    description: Permite resetear la racha de un jugador.
+    default: op
+  killstreaks.reload:
+    description: Permite recargar la configuración del plugin.
+    default: op
